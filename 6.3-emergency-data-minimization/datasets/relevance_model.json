@@ -1,0 +1,314 @@
+{
+  "dataset_name": "EDCF_Relevance_Model_G",
+  "threshold_gamma": 0.7,
+  "notes": {
+    "category_universe": {
+      "acute_critical": [
+        "Allergies",
+        "ActiveMedications",
+        "ProblemList",
+        "RecentLabs",
+        "Vitals",
+        "ImagingSummary",
+        "Procedures",
+        "DiagnosisSummary",
+        "RespiratoryHistory"
+      ],
+      "sensitive_longitudinal": [
+        "PsychiatricNotes",
+        "SocialHistory",
+        "SexualHealth",
+        "SubstanceUse",
+        "FamilyHistory",
+        "GeneticRisk",
+        "TherapyNotes",
+        "LongitudinalProgressNotes"
+      ],
+      "operational": [
+        "EmergencyContacts",
+        "AdvanceDirectives"
+      ]
+    },
+    "interpretation": {
+      "edges": "Weighted relevance edges (emergency_state -> health_record_label) with edge_weight in [0,1].",
+      "threshold_gamma": "Labels connected by edges with edge_weight >= threshold_gamma are included in A_gamma(So).",
+      "required_labels": "Clinical Liveness Inclusion Req(s): always included in A*(So) for active emergency states."
+    }
+  },
+  "edges": [
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "ActiveMedications",
+      "edge_weight": 0.95
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.95
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "ImagingSummary",
+      "edge_weight": 0.9
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "RecentLabs",
+      "edge_weight": 0.85
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "Procedures",
+      "edge_weight": 0.8
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.75
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.72
+    },
+    {
+      "emergency_state": "Trauma",
+      "health_record_label": "AdvanceDirectives",
+      "edge_weight": 0.6
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.98
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "ActiveMedications",
+      "edge_weight": 0.92
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "RecentLabs",
+      "edge_weight": 0.88
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "Procedures",
+      "edge_weight": 0.82
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.78
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.74
+    },
+    {
+      "emergency_state": "CardiacArrest",
+      "health_record_label": "ImagingSummary",
+      "edge_weight": 0.65
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.97
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "RecentLabs",
+      "edge_weight": 0.9
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "ImagingSummary",
+      "edge_weight": 0.85
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.78
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.72
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "Procedures",
+      "edge_weight": 0.66
+    },
+    {
+      "emergency_state": "Anaphylaxis",
+      "health_record_label": "Allergies",
+      "edge_weight": 1.0
+    },
+    {
+      "emergency_state": "Anaphylaxis",
+      "health_record_label": "ActiveMedications",
+      "edge_weight": 0.92
+    },
+    {
+      "emergency_state": "Anaphylaxis",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.88
+    },
+    {
+      "emergency_state": "Anaphylaxis",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.76
+    },
+    {
+      "emergency_state": "Anaphylaxis",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.72
+    },
+    {
+      "emergency_state": "Anaphylaxis",
+      "health_record_label": "ImagingSummary",
+      "edge_weight": 0.5
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "ImagingSummary",
+      "edge_weight": 0.95
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.9
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.84
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "RecentLabs",
+      "edge_weight": 0.8
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "ActiveMedications",
+      "edge_weight": 0.78
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.74
+    },
+    {
+      "emergency_state": "Stroke",
+      "health_record_label": "Procedures",
+      "edge_weight": 0.62
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "RecentLabs",
+      "edge_weight": 0.96
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.9
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.82
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.78
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "ActiveMedications",
+      "edge_weight": 0.75
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "Procedures",
+      "edge_weight": 0.72
+    },
+    {
+      "emergency_state": "Sepsis",
+      "health_record_label": "ImagingSummary",
+      "edge_weight": 0.68
+    },
+    {
+      "emergency_state": "Unconsciousness",
+      "health_record_label": "Vitals",
+      "edge_weight": 0.95
+    },
+    {
+      "emergency_state": "Unconsciousness",
+      "health_record_label": "ActiveMedications",
+      "edge_weight": 0.85
+    },
+    {
+      "emergency_state": "Unconsciousness",
+      "health_record_label": "ProblemList",
+      "edge_weight": 0.8
+    },
+    {
+      "emergency_state": "Unconsciousness",
+      "health_record_label": "DiagnosisSummary",
+      "edge_weight": 0.75
+    },
+    {
+      "emergency_state": "Unconsciousness",
+      "health_record_label": "EmergencyContacts",
+      "edge_weight": 0.9
+    },
+    {
+      "emergency_state": "Unconsciousness",
+      "health_record_label": "RecentLabs",
+      "edge_weight": 0.65
+    },
+    {
+      "emergency_state": "Hypoxia",
+      "health_record_label": "RespiratoryHistory",
+      "edge_weight": 0.9
+    }
+  ],
+  "required_labels": {
+    "Trauma": [
+      "Allergies",
+      "ActiveMedications",
+      "EmergencyContacts"
+    ],
+    "CardiacArrest": [
+      "Allergies",
+      "ActiveMedications"
+    ],
+    "Hypoxia": [
+      "Allergies",
+      "ActiveMedications"
+    ],
+    "Anaphylaxis": [
+      "Allergies",
+      "ActiveMedications",
+      "EmergencyContacts"
+    ],
+    "Stroke": [
+      "Allergies",
+      "ActiveMedications"
+    ],
+    "Sepsis": [
+      "Allergies",
+      "ActiveMedications"
+    ],
+    "Unconsciousness": [
+      "Allergies",
+      "ActiveMedications",
+      "EmergencyContacts",
+      "AdvanceDirectives"
+    ]
+  }
+}

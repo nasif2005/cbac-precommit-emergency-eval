@@ -1,0 +1,65 @@
+[
+  {
+    "case_id": "E01",
+    "active_emergency_states": [
+      "Trauma"
+    ]
+  },
+  {
+    "case_id": "E02",
+    "active_emergency_states": [
+      "CardiacArrest"
+    ]
+  },
+  {
+    "case_id": "E03",
+    "active_emergency_states": [
+      "Hypoxia"
+    ]
+  },
+  {
+    "case_id": "E04",
+    "active_emergency_states": [
+      "Anaphylaxis"
+    ]
+  },
+  {
+    "case_id": "E05",
+    "active_emergency_states": [
+      "Stroke"
+    ]
+  },
+  {
+    "case_id": "E06",
+    "active_emergency_states": [
+      "Sepsis"
+    ]
+  },
+  {
+    "case_id": "E07",
+    "active_emergency_states": [
+      "Unconsciousness"
+    ]
+  },
+  {
+    "case_id": "M01",
+    "active_emergency_states": [
+      "Trauma"
+    ]
+  },
+  {
+    "case_id": "M02",
+    "active_emergency_states": [
+      "Trauma",
+      "Hypoxia"
+    ]
+  },
+  {
+    "case_id": "M03",
+    "active_emergency_states": [
+      "Trauma",
+      "Hypoxia",
+      "Unconsciousness"
+    ]
+  }
+]

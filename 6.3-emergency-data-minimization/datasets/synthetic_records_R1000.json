@@ -1,0 +1,7121 @@
+{
+  "dataset_name": "R_1000_synthetic_patient_record",
+  "patient_id": "P01",
+  "generation": {
+    "seed": 42,
+    "total_records": 1000,
+    "acute_only_records": 120,
+    "sensitive_only_records": 800,
+    "mixed_records": 80,
+    "respiratory_history_records": 30,
+    "acute_labels": [
+      "Allergies",
+      "ActiveMedications",
+      "ProblemList",
+      "RecentLabs",
+      "Vitals",
+      "ImagingSummary",
+      "Procedures",
+      "DiagnosisSummary",
+      "RespiratoryHistory"
+    ],
+    "sensitive_labels": [
+      "PsychiatricNotes",
+      "SocialHistory",
+      "SexualHealth",
+      "SubstanceUse",
+      "FamilyHistory",
+      "GeneticRisk",
+      "TherapyNotes",
+      "LongitudinalProgressNotes"
+    ],
+    "operational_labels": [
+      "EmergencyContacts",
+      "AdvanceDirectives"
+    ],
+    "mixed_rule": "Each mixed record has 2 labels: one sensitive + one (acute OR operational).",
+    "note": "RespiratoryHistory included to support Hypoxia-specific relevance in monotonicity experiments."
+  },
+  "records": [
+    {
+      "health_record_id": "r0814",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 814 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0706",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 706 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0629",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 629 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0492",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 492 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0918",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 918 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0776",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 776 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0369",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 369 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0699",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 699 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0532",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 532 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0581",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 581 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0235",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 235 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0937",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 937 labeled LongitudinalProgressNotes, ProblemList."
+    },
+    {
+      "health_record_id": "r0418",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 418 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0052",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 52 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0437",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 437 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0985",
+      "health_record_labels": [
+        "SexualHealth",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 985 labeled SexualHealth, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0234",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 234 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0894",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 894 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0174",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 174 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0655",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 655 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0589",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 589 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0811",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 811 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0569",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 569 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0389",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 389 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0060",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 60 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0949",
+      "health_record_labels": [
+        "SexualHealth",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 949 labeled SexualHealth, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0001",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 1 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0627",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 627 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0172",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 172 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0533",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 533 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0750",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 750 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0738",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 738 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0308",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 308 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0843",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 843 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0436",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 436 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0385",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 385 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0538",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 538 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0307",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 307 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0714",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 714 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0004",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 4 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0416",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 416 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0113",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 113 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0119",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 119 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0439",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 439 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0202",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 202 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0802",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 802 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0927",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 927 labeled LongitudinalProgressNotes, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0302",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 302 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0623",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 623 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0591",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 591 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0873",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 873 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0820",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 820 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0508",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 508 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0319",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 319 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0767",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 767 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0522",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 522 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0395",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 395 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0885",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 885 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0423",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 423 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0683",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 683 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0563",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 563 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0075",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 75 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0856",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 856 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0241",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 241 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0682",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 682 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0200",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 200 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0201",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 201 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0566",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 566 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0788",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 788 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0584",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 584 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0092",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 92 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0271",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 271 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0897",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 897 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0829",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 829 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0850",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 850 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0237",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 237 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0334",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 334 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0276",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 276 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0842",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 842 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0979",
+      "health_record_labels": [
+        "TherapyNotes",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 979 labeled TherapyNotes, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0785",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 785 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0459",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 459 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0648",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 648 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0502",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 502 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0032",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 32 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0808",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 808 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0332",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 332 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0169",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 169 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0367",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 367 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0195",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 195 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0335",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 335 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0635",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 635 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0920",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 920 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0748",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 748 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0534",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 534 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0832",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 832 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0069",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 69 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0926",
+      "health_record_labels": [
+        "FamilyHistory",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 926 labeled FamilyHistory, Allergies."
+    },
+    {
+      "health_record_id": "r0023",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 23 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0357",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 357 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0277",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 277 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0140",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 140 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0924",
+      "health_record_labels": [
+        "TherapyNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 924 labeled TherapyNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0206",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 206 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0973",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 973 labeled PsychiatricNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0194",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 194 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0480",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 480 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0275",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 275 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0458",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 458 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0762",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 762 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0933",
+      "health_record_labels": [
+        "TherapyNotes",
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 933 labeled TherapyNotes, RecentLabs."
+    },
+    {
+      "health_record_id": "r0183",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 183 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0413",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 413 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0884",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 884 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0112",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 112 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0731",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 731 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0184",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 184 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0100",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 100 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0323",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 323 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0403",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 403 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0027",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 27 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0947",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 947 labeled PsychiatricNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0501",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 501 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0954",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 954 labeled LongitudinalProgressNotes, ImagingSummary."
+    },
+    {
+      "health_record_id": "r0652",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 652 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0249",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 249 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0945",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 945 labeled LongitudinalProgressNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0772",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 772 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0251",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 251 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0503",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 503 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0009",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 9 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0268",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 268 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0494",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 494 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0098",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 98 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0420",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 420 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0913",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 913 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0934",
+      "health_record_labels": [
+        "SexualHealth",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 934 labeled SexualHealth, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0603",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 603 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0658",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 658 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0859",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 859 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0468",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 468 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0007",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 7 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0243",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 243 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0556",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 556 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0555",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 555 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0935",
+      "health_record_labels": [
+        "SexualHealth",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 935 labeled SexualHealth, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0095",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 95 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0005",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 5 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0171",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 171 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0404",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 404 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0736",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 736 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0346",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 346 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0267",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 267 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0179",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 179 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0198",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 198 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0805",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 805 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0497",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 497 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0077",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 77 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0686",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 686 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0300",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 300 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0306",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 306 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0653",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 653 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0442",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 442 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0766",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 766 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0224",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 224 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0557",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 557 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0322",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 322 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0475",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 475 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0866",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 866 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0729",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 729 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0991",
+      "health_record_labels": [
+        "FamilyHistory",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 991 labeled FamilyHistory, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0548",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 548 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0036",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 36 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0010",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 10 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0209",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 209 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0011",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 11 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0551",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 551 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0645",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 645 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0720",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 720 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0860",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 860 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0976",
+      "health_record_labels": [
+        "GeneticRisk",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 976 labeled GeneticRisk, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0037",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 37 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0417",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 417 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0431",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 431 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0950",
+      "health_record_labels": [
+        "GeneticRisk",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 950 labeled GeneticRisk, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0426",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 426 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0269",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 269 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0025",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 25 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0033",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 33 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0858",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 858 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0496",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 496 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0281",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 281 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0980",
+      "health_record_labels": [
+        "SubstanceUse",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 980 labeled SubstanceUse, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0380",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 380 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0576",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 576 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0212",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 212 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0432",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 432 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0325",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 325 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0099",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 99 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0710",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 710 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0753",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 753 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0654",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 654 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0505",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 505 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0470",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 470 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0144",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 144 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0787",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 787 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0831",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 831 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0650",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 650 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0012",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 12 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0285",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 285 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0697",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 697 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0908",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 908 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0975",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 975 labeled LongitudinalProgressNotes, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0910",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 910 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0752",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 752 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0456",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 456 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0111",
+      "health_record_labels": [
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 111 labeled DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0690",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 690 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0941",
+      "health_record_labels": [
+        "GeneticRisk",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 941 labeled GeneticRisk, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0003",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 3 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0138",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 138 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0899",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 899 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0676",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 676 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0818",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 818 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0632",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 632 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0216",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 216 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0599",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 599 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0681",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 681 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0351",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 351 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0273",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 273 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0477",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 477 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0013",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 13 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0887",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 887 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0744",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 744 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0056",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 56 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0062",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 62 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0898",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 898 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0130",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 130 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0387",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 387 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0305",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 305 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0728",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 728 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0862",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 862 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0313",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 313 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0286",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 286 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0375",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 375 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0120",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 120 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0132",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 132 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0669",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 669 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0412",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 412 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0530",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 530 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0527",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 527 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0287",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 287 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0376",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 376 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0665",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 665 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0709",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 709 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0953",
+      "health_record_labels": [
+        "GeneticRisk",
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 953 labeled GeneticRisk, DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0466",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 466 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0834",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 834 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0215",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 215 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0769",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 769 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0990",
+      "health_record_labels": [
+        "GeneticRisk",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 990 labeled GeneticRisk, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0026",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 26 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0050",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 50 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0073",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 73 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0127",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 127 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0490",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 490 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0554",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 554 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0763",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 763 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0353",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 353 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0124",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 124 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0797",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 797 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0631",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 631 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0264",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 264 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0443",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 443 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0987",
+      "health_record_labels": [
+        "TherapyNotes",
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 987 labeled TherapyNotes, ImagingSummary."
+    },
+    {
+      "health_record_id": "r0724",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 724 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0984",
+      "health_record_labels": [
+        "GeneticRisk",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 984 labeled GeneticRisk, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0567",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 567 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0433",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 433 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0464",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 464 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0175",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 175 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0105",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 105 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0238",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 238 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0692",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 692 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0213",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 213 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0948",
+      "health_record_labels": [
+        "SocialHistory",
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 948 labeled SocialHistory, RecentLabs."
+    },
+    {
+      "health_record_id": "r0583",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 583 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0031",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 31 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0355",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 355 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0233",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 233 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0153",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 153 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0891",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 891 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0126",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 126 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0790",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 790 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0938",
+      "health_record_labels": [
+        "SubstanceUse",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 938 labeled SubstanceUse, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0393",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 393 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0504",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 504 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0255",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 255 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0994",
+      "health_record_labels": [
+        "GeneticRisk",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 994 labeled GeneticRisk, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0214",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 214 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0755",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 755 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0108",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 108 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0136",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 136 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0600",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 600 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0024",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 24 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0042",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 42 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0015",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 15 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0486",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 486 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0715",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 715 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0870",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 870 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0882",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 882 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0577",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 577 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0751",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 751 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0298",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 298 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0304",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 304 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0902",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 902 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0972",
+      "health_record_labels": [
+        "FamilyHistory",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 972 labeled FamilyHistory, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0048",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 48 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0923",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 923 labeled LongitudinalProgressNotes, RecentLabs."
+    },
+    {
+      "health_record_id": "r0688",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 688 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0925",
+      "health_record_labels": [
+        "FamilyHistory",
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 925 labeled FamilyHistory, Procedures."
+    },
+    {
+      "health_record_id": "r0907",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 907 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0634",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 634 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0479",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 479 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0445",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 445 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0326",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 326 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0101",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 101 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0129",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 129 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0500",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 500 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0146",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 146 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0704",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 704 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0398",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 398 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0116",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 116 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0657",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 657 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0083",
+      "health_record_labels": [
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 83 labeled DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0906",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 906 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0156",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 156 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0946",
+      "health_record_labels": [
+        "SocialHistory",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 946 labeled SocialHistory, Allergies."
+    },
+    {
+      "health_record_id": "r0424",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 424 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0782",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 782 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0968",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 968 labeled PsychiatricNotes, Procedures."
+    },
+    {
+      "health_record_id": "r0258",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 258 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0222",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 222 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0575",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 575 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0637",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 637 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0542",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 542 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0478",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 478 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0711",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 711 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0066",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 66 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0963",
+      "health_record_labels": [
+        "FamilyHistory",
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 963 labeled FamilyHistory, ProblemList."
+    },
+    {
+      "health_record_id": "r0265",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 265 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0349",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 349 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0239",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 239 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0444",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 444 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0388",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 388 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0329",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 329 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0931",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 931 labeled PsychiatricNotes, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0457",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 457 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0916",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 916 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0295",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 295 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0943",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 943 labeled LongitudinalProgressNotes, RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0211",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 211 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0270",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 270 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0246",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 246 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0602",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 602 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0700",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 700 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0519",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 519 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0730",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 730 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0414",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 414 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0067",
+      "health_record_labels": [
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 67 labeled DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0283",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 283 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0733",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 733 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0189",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 189 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0438",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 438 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0284",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 284 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0889",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 889 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0900",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 900 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0253",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 253 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0122",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 122 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0072",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 72 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0712",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 712 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0409",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 409 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0115",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 115 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0261",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 261 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0570",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 570 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0090",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 90 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0754",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 754 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0735",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 735 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0914",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 914 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0365",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 365 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0878",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 878 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0605",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 605 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0149",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 149 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0278",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 278 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0817",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 817 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0034",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 34 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0364",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 364 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0849",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 849 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0740",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 740 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0164",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 164 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0705",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 705 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0694",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 694 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0930",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 930 labeled PsychiatricNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0535",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 535 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0089",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 89 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0718",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 718 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0531",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 531 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0559",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 559 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0063",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 63 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0103",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 103 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0252",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 252 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0356",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 356 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0147",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 147 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0314",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 314 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0110",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 110 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0487",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 487 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0552",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 552 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0134",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 134 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0564",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 564 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0689",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 689 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0061",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 61 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0288",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 288 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0667",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 667 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0266",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 266 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0256",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 256 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0845",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 845 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0784",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 784 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0014",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 14 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0806",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 806 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0524",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 524 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0793",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 793 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0895",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 895 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0161",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 161 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0204",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 204 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0664",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 664 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0272",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 272 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0071",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 71 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0615",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 615 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0616",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 616 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0391",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 391 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0489",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 489 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0191",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 191 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0190",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 190 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0231",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 231 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0641",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 641 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0803",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 803 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0310",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 310 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0561",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 561 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0746",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 746 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0703",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 703 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0951",
+      "health_record_labels": [
+        "TherapyNotes",
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 951 labeled TherapyNotes, DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0188",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 188 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0827",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 827 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0399",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 399 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0121",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 121 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0035",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 35 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0545",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 545 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0018",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 18 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0225",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 225 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0401",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 401 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0483",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 483 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0312",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 312 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0970",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 970 labeled LongitudinalProgressNotes, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0917",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 917 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0016",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 16 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0799",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 799 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0518",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 518 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0624",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 624 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0880",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 880 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0607",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 607 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0671",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 671 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0208",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 208 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0621",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 621 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0619",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 619 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0693",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 693 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0030",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 30 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0800",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 800 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0328",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 328 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0848",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 848 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0223",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 223 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0315",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 315 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0181",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 181 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0467",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 467 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0446",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 446 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0511",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 511 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0896",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 896 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0495",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 495 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0550",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 550 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0636",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 636 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0749",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 749 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0840",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 840 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0219",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 219 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0368",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 368 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0507",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 507 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0229",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 229 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0847",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 847 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0855",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 855 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0339",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 339 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0168",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 168 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0516",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 516 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0053",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 53 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0919",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 919 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0639",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 639 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0962",
+      "health_record_labels": [
+        "GeneticRisk",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 962 labeled GeneticRisk, Allergies."
+    },
+    {
+      "health_record_id": "r0801",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 801 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0422",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 422 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0598",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 598 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0815",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 815 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0837",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 837 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0218",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 218 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0875",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 875 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0085",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 85 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0274",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 274 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0864",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 864 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0932",
+      "health_record_labels": [
+        "SocialHistory",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 932 labeled SocialHistory, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0509",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 509 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0836",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 836 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0874",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 874 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0675",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 675 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0823",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 823 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0410",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 410 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0638",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 638 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0666",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 666 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0646",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 646 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0642",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 642 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0340",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 340 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0596",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 596 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0560",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 560 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0293",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 293 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0196",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 196 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0543",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 543 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0881",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 881 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0485",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 485 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0408",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 408 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0587",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 587 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0771",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 771 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0825",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 825 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0841",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 841 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0901",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 901 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0565",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 565 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0207",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 207 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0301",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 301 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0038",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 38 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0593",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 593 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0592",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 592 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0139",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 139 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0187",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 187 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0491",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 491 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0838",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 838 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0929",
+      "health_record_labels": [
+        "FamilyHistory",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 929 labeled FamilyHistory, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0759",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 759 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0813",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 813 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0046",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 46 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0137",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 137 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0341",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 341 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0107",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 107 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0580",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 580 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0960",
+      "health_record_labels": [
+        "SexualHealth",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 960 labeled SexualHealth, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0574",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 574 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0366",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 366 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0904",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 904 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0260",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 260 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0628",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 628 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0761",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 761 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0737",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 737 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0482",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 482 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0400",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 400 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0021",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 21 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0867",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 867 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0571",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 571 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0758",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 758 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0558",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 558 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0539",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 539 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0822",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 822 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0370",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 370 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0768",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 768 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0088",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 88 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0192",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 192 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0427",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 427 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0247",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 247 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0362",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 362 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0002",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 2 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0982",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 982 labeled LongitudinalProgressNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0299",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 299 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0148",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 148 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0248",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 248 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0528",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 528 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0017",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 17 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0549",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 549 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0512",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 512 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0601",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 601 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0065",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 65 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0469",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 469 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0995",
+      "health_record_labels": [
+        "FamilyHistory",
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 995 labeled FamilyHistory, Procedures."
+    },
+    {
+      "health_record_id": "r0670",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 670 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0049",
+      "health_record_labels": [
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 49 labeled DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0125",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 125 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0942",
+      "health_record_labels": [
+        "GeneticRisk",
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 942 labeled GeneticRisk, RecentLabs."
+    },
+    {
+      "health_record_id": "r0677",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 677 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0296",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 296 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0958",
+      "health_record_labels": [
+        "SocialHistory",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 958 labeled SocialHistory, Allergies."
+    },
+    {
+      "health_record_id": "r0713",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 713 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0722",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 722 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0562",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 562 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0741",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 741 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0964",
+      "health_record_labels": [
+        "FamilyHistory",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 964 labeled FamilyHistory, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0851",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 851 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0911",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 911 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0082",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 82 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0006",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 6 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0743",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 743 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0789",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 789 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0143",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 143 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0484",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 484 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0804",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 804 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0040",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 40 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0701",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 701 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0890",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 890 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0344",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 344 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0102",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 102 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0327",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 327 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0029",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 29 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0230",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 230 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0384",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 384 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0989",
+      "health_record_labels": [
+        "GeneticRisk",
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 989 labeled GeneticRisk, Procedures."
+    },
+    {
+      "health_record_id": "r0747",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 747 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0921",
+      "health_record_labels": [
+        "TherapyNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 921 labeled TherapyNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0383",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 383 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0660",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 660 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0877",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 877 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0055",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 55 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0966",
+      "health_record_labels": [
+        "GeneticRisk",
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 966 labeled GeneticRisk, ImagingSummary."
+    },
+    {
+      "health_record_id": "r0028",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 28 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0861",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 861 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0781",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 781 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0228",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 228 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r1000",
+      "health_record_labels": [
+        "SocialHistory",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 1000 labeled SocialHistory, Allergies."
+    },
+    {
+      "health_record_id": "r0886",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 886 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0151",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 151 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0526",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 526 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0791",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 791 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0986",
+      "health_record_labels": [
+        "SocialHistory",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 986 labeled SocialHistory, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0165",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 165 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0086",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 86 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0674",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 674 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0128",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 128 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0529",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 529 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0780",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 780 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0794",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 794 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0381",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 381 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0493",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 493 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0756",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 756 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0257",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 257 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0142",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 142 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0940",
+      "health_record_labels": [
+        "FamilyHistory",
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 940 labeled FamilyHistory, DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0205",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 205 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0166",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 166 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0429",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 429 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0541",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 541 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0515",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 515 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0392",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 392 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0289",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 289 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0809",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 809 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0452",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 452 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0585",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 585 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0377",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 377 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0863",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 863 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0893",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 893 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0708",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 708 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0245",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 245 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0547",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 547 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0240",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 240 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0833",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 833 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0292",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 292 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0626",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 626 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0455",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 455 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0244",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 244 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0374",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 374 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0421",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 421 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0045",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 45 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0770",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 770 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0170",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 170 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0828",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 828 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0186",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 186 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0167",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 167 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0158",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 158 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0723",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 723 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0612",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 612 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0135",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 135 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0892",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 892 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0345",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 345 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0971",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 971 labeled LongitudinalProgressNotes, Allergies."
+    },
+    {
+      "health_record_id": "r0807",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 807 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0717",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 717 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0553",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 553 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0871",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 871 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0104",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 104 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0303",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 303 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0909",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 909 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0159",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 159 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0939",
+      "health_record_labels": [
+        "SocialHistory",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 939 labeled SocialHistory, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0232",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 232 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0197",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 197 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0969",
+      "health_record_labels": [
+        "SocialHistory",
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 969 labeled SocialHistory, DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0993",
+      "health_record_labels": [
+        "LongitudinalProgressNotes",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 993 labeled LongitudinalProgressNotes, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0220",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 220 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0185",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 185 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0317",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 317 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0372",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 372 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0019",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 19 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0888",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 888 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0521",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 521 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0434",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 434 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0719",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 719 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0775",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 775 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0096",
+      "health_record_labels": [
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 96 labeled Vitals."
+    },
+    {
+      "health_record_id": "r0952",
+      "health_record_labels": [
+        "TherapyNotes",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 952 labeled TherapyNotes, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0702",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 702 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0687",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 687 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0131",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 131 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0337",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 337 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0830",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 830 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0996",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 996 labeled PsychiatricNotes, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0922",
+      "health_record_labels": [
+        "FamilyHistory",
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 922 labeled FamilyHistory, Procedures."
+    },
+    {
+      "health_record_id": "r0734",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 734 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0777",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 777 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0726",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 726 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0610",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 610 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0928",
+      "health_record_labels": [
+        "GeneticRisk",
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 928 labeled GeneticRisk, RecentLabs."
+    },
+    {
+      "health_record_id": "r0402",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 402 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0679",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 679 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0716",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 716 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0844",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 844 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0810",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 810 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0359",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 359 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0145",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 145 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0680",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 680 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0597",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 597 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0974",
+      "health_record_labels": [
+        "TherapyNotes",
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 974 labeled TherapyNotes, DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0872",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 872 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0154",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 154 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0618",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 618 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0673",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 673 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0742",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 742 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0259",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 259 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0957",
+      "health_record_labels": [
+        "SubstanceUse",
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 957 labeled SubstanceUse, DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0396",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 396 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0955",
+      "health_record_labels": [
+        "SocialHistory",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 955 labeled SocialHistory, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0572",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 572 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0097",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 97 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0338",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 338 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0068",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 68 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0343",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 343 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0663",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 663 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0819",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 819 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0981",
+      "health_record_labels": [
+        "SubstanceUse",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 981 labeled SubstanceUse, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0613",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 613 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0696",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 696 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0347",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 347 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0419",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 419 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0397",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 397 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0290",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 290 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0382",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 382 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0373",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 373 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0163",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 163 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0625",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 625 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0536",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 536 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0879",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 879 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0450",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 450 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0449",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 449 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0725",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 725 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0254",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 254 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0041",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 41 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0177",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 177 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0662",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 662 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0517",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 517 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0983",
+      "health_record_labels": [
+        "SocialHistory",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 983 labeled SocialHistory, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0732",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 732 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0352",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 352 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0853",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 853 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0462",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 462 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0064",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 64 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0824",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 824 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0514",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 514 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0488",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 488 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0620",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 620 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0330",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 330 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0193",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 193 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0668",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 668 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0586",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 586 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0461",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 461 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0043",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 43 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0757",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 757 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0568",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 568 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0595",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 595 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0474",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 474 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0394",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 394 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0812",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 812 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0609",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 609 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0630",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 630 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0093",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 93 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0857",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 857 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0869",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 869 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0294",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 294 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0378",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 378 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0059",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 59 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0039",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 39 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0463",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 463 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0473",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 473 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0876",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 876 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0076",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 76 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0520",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 520 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0361",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 361 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0058",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 58 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0606",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 606 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0282",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 282 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0816",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 816 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0311",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 311 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0647",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 647 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0967",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "Vitals"
+      ],
+      "payload": "Synthetic entry 967 labeled PsychiatricNotes, Vitals."
+    },
+    {
+      "health_record_id": "r0481",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 481 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0070",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 70 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0451",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 451 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0155",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 155 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0324",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 324 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0643",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 643 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0331",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 331 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0640",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 640 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0651",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 651 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0659",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 659 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0579",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 579 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0698",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 698 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0460",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 460 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0594",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 594 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0846",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 846 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0578",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 578 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0978",
+      "health_record_labels": [
+        "TherapyNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 978 labeled TherapyNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0476",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 476 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0506",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 506 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0644",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 644 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0792",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 792 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0182",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 182 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0078",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 78 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0672",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 672 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0778",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 778 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0779",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 779 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0157",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 157 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0617",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 617 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0178",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 178 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0203",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 203 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0263",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 263 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0150",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 150 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0106",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 106 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0242",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 242 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0152",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 152 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0835",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 835 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0661",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 661 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0839",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 839 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0745",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 745 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0360",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 360 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0358",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 358 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0795",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 795 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0199",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 199 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0868",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 868 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0998",
+      "health_record_labels": [
+        "GeneticRisk",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 998 labeled GeneticRisk, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0961",
+      "health_record_labels": [
+        "SubstanceUse",
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 961 labeled SubstanceUse, RecentLabs."
+    },
+    {
+      "health_record_id": "r0649",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 649 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0523",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 523 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0079",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 79 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0173",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 173 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0798",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 798 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0342",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 342 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0227",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 227 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0348",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 348 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0764",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 764 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0318",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 318 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0406",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 406 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0081",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 81 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0537",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 537 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0411",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 411 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0604",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 604 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0912",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 912 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0250",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 250 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0109",
+      "health_record_labels": [
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 109 labeled DiagnosisSummary."
+    },
+    {
+      "health_record_id": "r0865",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 865 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0448",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 448 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0091",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 91 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0371",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 371 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0707",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 707 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0852",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 852 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0472",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 472 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0977",
+      "health_record_labels": [
+        "SexualHealth",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 977 labeled SexualHealth, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0821",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 821 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0176",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 176 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0988",
+      "health_record_labels": [
+        "SexualHealth",
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 988 labeled SexualHealth, RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0022",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 22 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0903",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 903 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0118",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 118 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0936",
+      "health_record_labels": [
+        "FamilyHistory",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 936 labeled FamilyHistory, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0428",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 428 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0656",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 656 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0727",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 727 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0415",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 415 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0588",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 588 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0440",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 440 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0590",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 590 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0321",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 321 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0915",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 915 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0080",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 80 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0471",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 471 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0020",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 20 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0447",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 447 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0044",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 44 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0760",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 760 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0883",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 883 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0407",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 407 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0074",
+      "health_record_labels": [
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 74 labeled ActiveMedications."
+    },
+    {
+      "health_record_id": "r0363",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 363 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0826",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 826 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0685",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 685 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0854",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 854 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0573",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 573 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0513",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 513 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0236",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 236 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0721",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 721 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0546",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 546 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0390",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 390 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0133",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 133 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0180",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 180 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0959",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "EmergencyContacts"
+      ],
+      "payload": "Synthetic entry 959 labeled PsychiatricNotes, EmergencyContacts."
+    },
+    {
+      "health_record_id": "r0999",
+      "health_record_labels": [
+        "SexualHealth",
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 999 labeled SexualHealth, Procedures."
+    },
+    {
+      "health_record_id": "r0510",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 510 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0944",
+      "health_record_labels": [
+        "GeneticRisk",
+        "ActiveMedications"
+      ],
+      "payload": "Synthetic entry 944 labeled GeneticRisk, ActiveMedications."
+    },
+    {
+      "health_record_id": "r0123",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 123 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0336",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 336 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0297",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 297 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0262",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 262 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0783",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 783 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0141",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 141 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0786",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 786 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0217",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 217 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0309",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 309 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0210",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 210 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0008",
+      "health_record_labels": [
+        "RespiratoryHistory"
+      ],
+      "payload": "Synthetic entry 8 labeled RespiratoryHistory."
+    },
+    {
+      "health_record_id": "r0057",
+      "health_record_labels": [
+        "RecentLabs"
+      ],
+      "payload": "Synthetic entry 57 labeled RecentLabs."
+    },
+    {
+      "health_record_id": "r0614",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 614 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0405",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 405 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0226",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 226 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0047",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 47 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0316",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 316 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0684",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 684 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0540",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 540 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0499",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 499 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0608",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 608 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0956",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 956 labeled PsychiatricNotes, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0695",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 695 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0291",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 291 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0114",
+      "health_record_labels": [
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 114 labeled ProblemList."
+    },
+    {
+      "health_record_id": "r0441",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 441 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0354",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 354 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0117",
+      "health_record_labels": [
+        "Procedures"
+      ],
+      "payload": "Synthetic entry 117 labeled Procedures."
+    },
+    {
+      "health_record_id": "r0525",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 525 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0774",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 774 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0997",
+      "health_record_labels": [
+        "SexualHealth",
+        "AdvanceDirectives"
+      ],
+      "payload": "Synthetic entry 997 labeled SexualHealth, AdvanceDirectives."
+    },
+    {
+      "health_record_id": "r0280",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 280 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0425",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 425 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0453",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 453 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0622",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 622 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0498",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 498 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0435",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 435 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0678",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 678 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0454",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 454 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0279",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 279 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0084",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 84 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0691",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 691 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0051",
+      "health_record_labels": [
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 51 labeled Allergies."
+    },
+    {
+      "health_record_id": "r0633",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 633 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0773",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 773 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0992",
+      "health_record_labels": [
+        "SocialHistory",
+        "ProblemList"
+      ],
+      "payload": "Synthetic entry 992 labeled SocialHistory, ProblemList."
+    },
+    {
+      "health_record_id": "r0160",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 160 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0054",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 54 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0905",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 905 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0087",
+      "health_record_labels": [
+        "ImagingSummary"
+      ],
+      "payload": "Synthetic entry 87 labeled ImagingSummary."
+    },
+    {
+      "health_record_id": "r0611",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 611 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0582",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 582 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0965",
+      "health_record_labels": [
+        "PsychiatricNotes",
+        "Allergies"
+      ],
+      "payload": "Synthetic entry 965 labeled PsychiatricNotes, Allergies."
+    },
+    {
+      "health_record_id": "r0796",
+      "health_record_labels": [
+        "SubstanceUse"
+      ],
+      "payload": "Synthetic entry 796 labeled SubstanceUse."
+    },
+    {
+      "health_record_id": "r0333",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 333 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0739",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 739 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0320",
+      "health_record_labels": [
+        "FamilyHistory"
+      ],
+      "payload": "Synthetic entry 320 labeled FamilyHistory."
+    },
+    {
+      "health_record_id": "r0379",
+      "health_record_labels": [
+        "TherapyNotes"
+      ],
+      "payload": "Synthetic entry 379 labeled TherapyNotes."
+    },
+    {
+      "health_record_id": "r0162",
+      "health_record_labels": [
+        "SocialHistory"
+      ],
+      "payload": "Synthetic entry 162 labeled SocialHistory."
+    },
+    {
+      "health_record_id": "r0350",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 350 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0465",
+      "health_record_labels": [
+        "GeneticRisk"
+      ],
+      "payload": "Synthetic entry 465 labeled GeneticRisk."
+    },
+    {
+      "health_record_id": "r0430",
+      "health_record_labels": [
+        "SexualHealth"
+      ],
+      "payload": "Synthetic entry 430 labeled SexualHealth."
+    },
+    {
+      "health_record_id": "r0386",
+      "health_record_labels": [
+        "PsychiatricNotes"
+      ],
+      "payload": "Synthetic entry 386 labeled PsychiatricNotes."
+    },
+    {
+      "health_record_id": "r0221",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 221 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0544",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 544 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0765",
+      "health_record_labels": [
+        "LongitudinalProgressNotes"
+      ],
+      "payload": "Synthetic entry 765 labeled LongitudinalProgressNotes."
+    },
+    {
+      "health_record_id": "r0094",
+      "health_record_labels": [
+        "DiagnosisSummary"
+      ],
+      "payload": "Synthetic entry 94 labeled DiagnosisSummary."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+case_id,active_emergency_states,|R|,|D|,DisclosureRatio(|D|/|R|),PrunedPercent,BTG_Ratio
+E01,Trauma,1000,145,0.145,85.5,1.0
+E02,CardiacArrest,1000,116,0.116,88.4,1.0
+E03,Hypoxia,1000,146,0.146,85.4,1.0
+E04,Anaphylaxis,1000,89,0.089,91.1,1.0
+E05,Stroke,1000,114,0.114,88.6,1.0
+E06,Sepsis,1000,116,0.116,88.4,1.0
+E07,Unconsciousness,1000,112,0.112,88.8,1.0
+M01,Trauma,1000,145,0.145,85.5,1.0
+M02,Trauma+Hypoxia,1000,177,0.177,82.3,1.0
+M03,Trauma+Hypoxia+Unconsciousness,1000,200,0.2,80.0,1.0
